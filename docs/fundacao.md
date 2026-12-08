@@ -31,6 +31,20 @@ o caso típico que a base precisa atender melhor.
 
 _Em discussão._
 
+**Decidido:**
+
+- **Stack provada em produção:** NestJS + Fastify + Prisma + PostgreSQL na API,
+  React + Vite no front-end, Docker Compose para serviços.
+- **O aluno instala tudo na própria máquina**, ensinado passo a passo, e aprende
+  a configurar a própria VPS. Instalar e configurar faz parte do que se ensina,
+  não é algo a esconder.
+- Consequência: a base precisa de **guias de instalação por sistema
+  operacional** e de uma verificação automática do ambiente (`dza doutor`) que
+  diga em português o que falta e como resolver.
+
+**Em aberto:** API e web separadas ou uma aplicação só; sistema operacional de
+referência para o aluno.
+
 ## 3. Autenticação e contas
 ## 4. Segurança
 ## 5. Dados
